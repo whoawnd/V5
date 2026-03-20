@@ -1,0 +1,21 @@
+node_modules/
+.env
+.env.local
+*.log
+npm-debug.log*
+.DS_Store
+.railway
+
+# ──────────────────────────────────────────────────────────
+# 이미지 파일 Git 제외 (용량 문제 해결)
+# → Railway 배포 시 Git LFS 또는 별도 에셋 서버 사용
+# ──────────────────────────────────────────────────────────
+# 아래 주석을 해제하면 이미지를 git에서 완전히 제외합니다.
+# (Railway 빌드 스크립트로 CDN에서 다운로드하거나
+#  GitHub LFS를 사용하는 경우 활성화하세요)
+#
+# public/images/terrain_*.png
+# public/images/char_*.png
+# public/images/icons/*.png
+# public/images/effects/*.png
+# public/images/ui/*.png
